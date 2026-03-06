@@ -1,6 +1,9 @@
 # Naming conventions
 
 ## General conventions
+- Code must be visually clear and easy to read. Use blank lines to separate logical blocks of code.
+- Leave a blank line before every `return` statement.
+- Code style must follow the format enforced by Laravel Pint.
 
 ### Backend folders
 - Backend folders should use **PascalCase**.
