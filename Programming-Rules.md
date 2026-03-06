@@ -38,7 +38,7 @@ Example:
 - Views must not contain business logic.
 - Views must not execute database queries.
 - Required relationships must be loaded before rendering the view to avoid unnecessary queries.
-- Attributes must be accessed according to the project convention.
+- Attributes must be accessed via getters.
 
 ## Interfaces
 - Interfaces must define contracts for the classes that implement them.
