@@ -44,6 +44,7 @@ Examples:
 - Factories should use **PascalCase** and end with `Factory`.
 - Environment variables should use **UPPER_SNAKE_CASE**.
 - Migration files should always be created using Laravel's helper command. For example, when creating a migration, use `php artisan make:migration create_[table_name]_table`, with `table_name` following the established naming convention.
+- Translation keys must use **camelCase**.
 
 ## Summary
 
@@ -62,6 +63,7 @@ Examples:
 - Variables
 - Functions / Methods
 - View files with multiple-word names
+- Translation keys
 
 ### lowercase
 - Standard view file names such as `index.blade.php`, `create.blade.php`, `show.blade.php`, and `edit.blade.php`
