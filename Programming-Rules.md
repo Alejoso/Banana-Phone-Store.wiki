@@ -7,6 +7,20 @@
 - Debugging functions such as `dd()`, `dump()`, `var_dump()`, `print_r()`, `echo`, and `print` must not be left in committed code.
 - All code must be formatted with Laravel Pint before requesting a merge request by running `./vendor/bin/pint`.
 
+## Frontend collaboration rules
+- The file `resources/views/layouts/app.blade.php` must not be modified.
+- Shared layout files must remain stable during feature development to avoid unnecessary merge conflicts.
+- If a change to `app.blade.php` is absolutely necessary, it must be discussed with the team first.
+
+## HTML simplicity rule
+- Views must keep the HTML structure simple and focused on functionality.
+- During feature development, do not spend time adding detailed styling or visual improvements.
+- Avoid adding custom CSS, inline styles, animations, or unnecessary frontend complexity.
+
+## Temporary frontend priority
+- While features are being developed in parallel, the team must prioritize functional and minimal Blade views.
+- Visual refinements and style unification should be handled after the main functionality has been integrated.
+
 ## Controllers
 - Controllers must only coordinate the flow of the request and delegate work to other classes.
 - Controllers must not contain business logic.
