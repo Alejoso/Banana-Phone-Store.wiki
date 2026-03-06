@@ -35,11 +35,11 @@ Examples:
 - Database column names should use **snake_case**.
 
 ### Additional conventions
-- Controllers should use PascalCase and end with Controller.
-- Form Requests should use PascalCase and end with Request.
-- Seeders should use PascalCase and end with Seeder.
-- Factories should use PascalCase and end with Factory.
-- Environment variables should use UPPER_SNAKE_CASE.
+- Controllers should use **PascalCase** and end with `Controller`.
+- Form Requests should use **PascalCase** and end with `Request`.
+- Seeders should use **PascalCase** and end with `Seeder`.
+- Factories should use **PascalCase** and end with `Factory`.
+- Environment variables should use **UPPER_SNAKE_CASE**.
 - Migration files should always be created using Laravel's helper command. For example, when creating a migration, use `php artisan make:migration create_[table_name]_table`, with `table_name` following the established naming convention.
 
 ## Summary
@@ -98,29 +98,28 @@ Use the resource controller structure shown in the reference image as a guide fo
 Naming a route should go as shown
 
 ```php
-Route::[verb]('[web/route]', [ControllerName::class, 'methodName'])->name('[resourceName].[viewName]');
+Route::[verb]('[web/route]', [ControllerName::class, 'methodName'])->name('[resourceName].[actionName]');
 ```
 - [verb]: The HTTP verb used by the route, such as get, post, patch, or delete.
 - [web/route]: The URI path of the route.
 - [resourceName]: The name of the module or resource.
-- [viewName]: The action or view associated with the route.
+- [actionName]: The controller action associated with the route, such as index, create, store, show, edit, update, or destroy.
 
 ## Example
-
 ```php
-Route::get('phone', [PhoneController::class, 'index'])->name('phone.index');
-Route::get('phone/create', [PhoneController::class, 'create'])->name('phone.create');
-Route::post('phone', [PhoneController::class, 'store'])->name('phone.store');
-Route::get('phone/{id}', [PhoneController::class, 'show'])->name('phone.show');
-Route::get('phone/{id}/edit', [PhoneController::class, 'edit'])->name('phone.edit');
-Route::put('phone/{id}', [PhoneController::class, 'update'])->name('phone.update');
-Route::delete('phone/{id}', [PhoneController::class, 'destroy'])->name('phone.destroy');
+Route::get('phones', [PhoneController::class, 'index'])->name('phones.index');
+Route::get('phones/create', [PhoneController::class, 'create'])->name('phones.create');
+Route::post('phones', [PhoneController::class, 'store'])->name('phones.store');
+Route::get('phones/{id}', [PhoneController::class, 'show'])->name('phones.show');
+Route::get('phones/{id}/edit', [PhoneController::class, 'edit'])->name('phones.edit');
+Route::put('phones/{id}', [PhoneController::class, 'update'])->name('phones.update');
+Route::delete('phones/{id}', [PhoneController::class, 'destroy'])->name('phones.destroy');
 ```
 
 In this case:
 
-- The route URI uses phone
-- The route name uses phone.*
+- The route URI uses phones
+- The route name uses phones.*
 - The controller is PhoneController
 - The views should be located in resources/views/phone
 
@@ -129,9 +128,9 @@ In this case:
 The resource name used in the URI and the route name must match the module naming used in the views and controller responsibility.
 
 **Correct example:**
-- URI: phone/create
-- Route name: phone.create
+- URI: phones/create
+- Route name: phones.create
 - View path: resources/views/phone/create.blade.php
 
-# Laravel pint
-Always, before requesting a merge request, use `./vendor/bin/pint`
+# Laravel Pint
+Before requesting a merge request, always run `./vendor/bin/pint`.
