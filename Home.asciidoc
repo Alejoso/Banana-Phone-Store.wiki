@@ -1,11 +1,12 @@
 ## Team Members
 
-| Role | Name |
-|------|------|
-| Member 1 | Simon Sloan Garcia Villa |
-| Member 2 | Alejandro Tirado Ramirez |
-| Member 3 | Laura |
-| Member 4 | Miguel |
+
+| Role      | Name                     |
+| --------- | ------------------------ |
+| Architect | Alejandro Tirado Ramirez |
+| Developer | Simon Sloan Garcia Villa |
+| Developer | Laura                    |
+| Developer | Miguel                   |
 
 ## Application Description
 
