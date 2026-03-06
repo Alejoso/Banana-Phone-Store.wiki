@@ -62,5 +62,68 @@ Example:
 - Routes must use the appropriate HTTP verb for the intended action.
 - Route names must follow the naming conventions defined in the corresponding documentation page.
 
+## Translations and project texts
+- All user-visible texts in the project must be stored inside `resources/lang/`.
+- Texts must not be hardcoded directly in views, controllers, or components.
+
+### Folder structure
+```text
+resources/
+└── lang/
+    ├── en/
+    │   ├── messages.php
+    │   ├── validation.php
+    │   └── auth.php
+    └── es/
+        ├── messages.php
+        ├── validation.php
+        └── auth.php
+```
+### Rules
+- `en/` contains English translations.
+- `es/` contains Spanish translations.
+- General interface texts should be stored in `messages.php`.
+- Validation texts should be stored in `validation.php`.
+- Authentication texts should be stored in `auth.php`.
+- Translation keys must use **camelCase**.
+- New translation files may be added if a module requires better organization.
+
+### Example
+#### `resources/lang/en/messages.php`
+```php
+<?php
+
+return [
+    'createPhone' => 'Create phone',
+    'saveButton' => 'Save',
+    'backButton' => 'Back',
+    'phoneCreatedSuccessfully' => 'Phone created successfully',
+];
+```
+
+#### `resources/lang/es/messages.php`
+```php
+<?php
+
+return [
+    'createPhone' => 'Crear teléfono',
+    'saveButton' => 'Guardar',
+    'backButton' => 'Volver',
+    'phoneCreatedSuccessfully' => 'Teléfono creado correctamente',
+];
+```
+
+### Usage example in Blade
+```blade
+<h1>{{ __('messages.createPhone') }}</h1>
+<button>{{ __('messages.saveButton') }}</button>
+<a href="{{ route('phones.index') }}">{{ __('messages.backButton') }}</a>
+```
+
+### Usage example in controllers
+```php
+return back()->with('success', __('messages.phoneCreatedSuccessfully'));
+```
+
 ## Team rule
 - If a teammate pushes code that does not follow the rules defined in this page or in the programming style documentation, they are going to be referred to this documentation and asked to correct the code accordingly.
