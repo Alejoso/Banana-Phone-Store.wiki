@@ -1,0 +1,18 @@
+## Team Members
+
+| Role | Name |
+|------|------|
+| Member 1 | Simon Sloan Garcia Villa |
+| Member 2 | Alejandro Tirado Ramirez |
+| Member 3 | Laura |
+| Member 4 | Miguel |
+
+## Application Description
+
+This application allows administrators to manage offices and the mobile phones available in each office. For users, it provides a platform to browse products and purchase them online.
+
+## Related Links
+
+- [Deliverable](#)
+- [Programming Style Guide](#)
+- [Programming Rules](#)
