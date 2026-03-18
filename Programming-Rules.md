@@ -8,9 +8,20 @@
 - All code must be formatted with Laravel Pint before requesting a merge request by running `./vendor/bin/pint`.
 
 ## Frontend collaboration rules
+
+- Inside each folder, every related view should be stored with a descriptive name.
+- The main view of a module should be named `index.blade.php`.
+- Additional views should be named according to their purpose, such as `create.blade.php`, `show.blade.php`, or `edit.blade.php`.
 - The file `resources/views/layouts/app.blade.php` must not be modified.
 - Shared layout files must remain stable during feature development to avoid unnecessary merge conflicts.
 - If a change to `app.blade.php` is absolutely necessary, it must be discussed with the team first.
+
+### Frontend distribution
+- Each module or resource should have its own folder inside `resources/views`.
+- For example:
+  - `resources/views/home`
+  - `resources/views/office`
+  - `resources/views/phone`
 
 ## HTML simplicity rule
 - Views must keep the HTML structure simple and focused on functionality.
@@ -70,11 +81,58 @@ Example:
 - Validation rules should not be placed directly inside controllers when a dedicated Request class can be used.
 
 ## Routes
+
+### General aspects
 - Every route must be associated with a controller action.
 - Routes must only define routing behavior.
 - Routes must not contain business logic.
 - Routes must use the appropriate HTTP verb for the intended action.
 - Route names must follow the naming conventions defined in the corresponding documentation page.
+
+### Route naming
+
+Use the resource controller structure shown in the reference image as a guide for organizing route purpose and naming.
+
+### Route definition format
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e88c679a-9b08-4145-910b-141325f97e14" />
+
+Naming a route should go as shown
+
+```php
+Route::[verb]('[web/route]', [ControllerName::class, 'methodName'])->name('[resourceName].[actionName]');
+```
+- [verb]: The HTTP verb used by the route, such as get, post, patch, or delete.
+- [web/route]: The URI path of the route.
+- [resourceName]: The name of the module or resource.
+- [actionName]: The controller action associated with the route, such as index, create, store, show, edit, update, or destroy.
+
+#### Example
+```php
+Route::get('phones', [PhoneController::class, 'index'])->name('phones.index');
+Route::get('phones/create', [PhoneController::class, 'create'])->name('phones.create');
+Route::post('phones', [PhoneController::class, 'store'])->name('phones.store');
+Route::get('phones/{id}', [PhoneController::class, 'show'])->name('phones.show');
+Route::get('phones/{id}/edit', [PhoneController::class, 'edit'])->name('phones.edit');
+Route::put('phones/{id}', [PhoneController::class, 'update'])->name('phones.update');
+Route::delete('phones/{id}', [PhoneController::class, 'destroy'])->name('phones.destroy');
+```
+
+In this case:
+
+- The route URI uses phones
+- The route name uses phones.*
+- The controller is PhoneController
+- The views should be located in resources/views/phone
+
+### Consistency rule
+
+The resource name used in the URI and the route name must match the module naming used in the views and controller responsibility.
+
+**Correct example:**
+- URI: phones/create
+- Route name: phones.create
+- View path: resources/views/phone/create.blade.php
 
 ## Translations and project texts
 - All user-visible texts in the project must be stored inside `resources/lang/`.
