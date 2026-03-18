@@ -95,7 +95,7 @@ Use the resource controller structure shown in the reference image as a guide fo
 
 ### Route definition format
 
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e88c679a-9b08-4145-910b-141325f97e14" />
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/08f37d7c-13b7-457b-b7a0-4f1b4fe582b0" />
 
 Naming a route should go as shown
 
