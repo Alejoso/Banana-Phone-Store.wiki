@@ -100,7 +100,7 @@ Use the resource controller structure shown in the reference image as a guide fo
 Naming a route should go as shown
 
 ```php
-Route::[verb]('[web/route]', [ControllerName::class, 'methodName'])->name('[resourceName].[actionName]');
+Route::[verb]('[web/route]', 'App\Http\Controllers\ControllerName@methodName')->name('[resourceName].[actionName]');
 ```
 - [verb]: The HTTP verb used by the route, such as get, post, patch, or delete.
 - [web/route]: The URI path of the route.
@@ -109,13 +109,13 @@ Route::[verb]('[web/route]', [ControllerName::class, 'methodName'])->name('[reso
 
 #### Example
 ```php
-Route::get('phones', [PhoneController::class, 'index'])->name('phones.index');
-Route::get('phones/create', [PhoneController::class, 'create'])->name('phones.create');
-Route::post('phones', [PhoneController::class, 'store'])->name('phones.store');
-Route::get('phones/{id}', [PhoneController::class, 'show'])->name('phones.show');
-Route::get('phones/{id}/edit', [PhoneController::class, 'edit'])->name('phones.edit');
-Route::put('phones/{id}', [PhoneController::class, 'update'])->name('phones.update');
-Route::delete('phones/{id}', [PhoneController::class, 'destroy'])->name('phones.destroy');
+Route::get('phones', 'App\Http\Controllers\PhoneController@index')->name('phones.index');
+Route::get('phones/create', 'App\Http\Controllers\PhoneController@create')->name('phones.create');
+Route::post('phones', 'App\Http\Controllers\PhoneController@store')->name('phones.store');
+Route::get('phones/{id}', 'App\Http\Controllers\PhoneController@show')->name('phones.show');
+Route::get('phones/{id}/edit', 'App\Http\Controllers\PhoneController@edit')->name('phones.edit');
+Route::put('phones/{id}', 'App\Http\Controllers\PhoneController@update')->name('phones.update');
+Route::delete('phones/{id}', 'App\Http\Controllers\PhoneController@destroy')->name('phones.destroy');
 ```
 
 In this case:
