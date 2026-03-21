@@ -105,23 +105,23 @@ Route::[verb]('[web/route]', 'App\Http\Controllers\ControllerName@methodName')->
 - [verb]: The HTTP verb used by the route, such as get, post, patch, or delete.
 - [web/route]: The URI path of the route.
 - [resourceName]: The name of the module or resource.
-- [actionName]: The controller action associated with the route, such as index, create, store, show, edit, update, or destroy.
+- [actionName]: The controller action associated with the route, such as index, create, save, show, edit, update, or destroy.
 
 #### Example
 ```php
-Route::get('phones', 'App\Http\Controllers\PhoneController@index')->name('phones.index');
-Route::get('phones/create', 'App\Http\Controllers\PhoneController@create')->name('phones.create');
-Route::post('phones', 'App\Http\Controllers\PhoneController@store')->name('phones.save');
-Route::get('phones/{id}', 'App\Http\Controllers\PhoneController@show')->name('phones.show');
-Route::get('phones/{id}/edit', 'App\Http\Controllers\PhoneController@edit')->name('phones.edit');
-Route::put('phones/{id}', 'App\Http\Controllers\PhoneController@update')->name('phones.update');
-Route::delete('phones/{id}', 'App\Http\Controllers\PhoneController@destroy')->name('phones.destroy');
+Route::get('phone', 'App\Http\Controllers\PhoneController@index')->name('phone.index');
+Route::get('phone/create', 'App\Http\Controllers\PhoneController@create')->name('phone.create');
+Route::post('phone', 'App\Http\Controllers\PhoneController@store')->name('phone.save');
+Route::get('phone/{id}', 'App\Http\Controllers\PhoneController@show')->name('phone.show');
+Route::get('phone/{id}/edit', 'App\Http\Controllers\PhoneController@edit')->name('phone.edit');
+Route::put('phone/{id}', 'App\Http\Controllers\PhoneController@update')->name('phone.update');
+Route::delete('phone/{id}', 'App\Http\Controllers\PhoneController@destroy')->name('phone.destroy');
 ```
 
 In this case:
 
-- The route URI uses phones
-- The route name uses phones.*
+- The route URI uses phone
+- The route name uses phone.*
 - The controller is PhoneController
 - The views should be located in resources/views/phone
 
@@ -130,8 +130,8 @@ In this case:
 The resource name used in the URI and the route name must match the module naming used in the views and controller responsibility.
 
 **Correct example:**
-- URI: phones/create
-- Route name: phones.create
+- URI: phone/create
+- Route name: phone.create
 - View path: resources/views/phone/create.blade.php
 
 ## Translations and project texts
