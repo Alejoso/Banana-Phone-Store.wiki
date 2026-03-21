@@ -111,7 +111,7 @@ Route::[verb]('[web/route]', 'App\Http\Controllers\ControllerName@methodName')->
 ```php
 Route::get('phones', 'App\Http\Controllers\PhoneController@index')->name('phones.index');
 Route::get('phones/create', 'App\Http\Controllers\PhoneController@create')->name('phones.create');
-Route::post('phones', 'App\Http\Controllers\PhoneController@store')->name('phones.store');
+Route::post('phones', 'App\Http\Controllers\PhoneController@store')->name('phones.svae');
 Route::get('phones/{id}', 'App\Http\Controllers\PhoneController@show')->name('phones.show');
 Route::get('phones/{id}/edit', 'App\Http\Controllers\PhoneController@edit')->name('phones.edit');
 Route::put('phones/{id}', 'App\Http\Controllers\PhoneController@update')->name('phones.update');
