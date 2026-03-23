@@ -1,5 +1,6 @@
 # 1. The top 3 best offices
-List the top 3 offices with the most invoices related. This is implemented in the file app/Http/Controllers/Admin/AdminOfficeController.php
+List the top 3 offices with the most invoices related. This is implemented in the file `app/Http/Controllers/Admin/AdminOfficeController.php`
+
 The implementation starts on line 75 and consists of this piece of code: 
 ```php
     public function topOffices(): View
@@ -12,7 +13,8 @@ The implementation starts on line 75 and consists of this piece of code:
     }
 ```
 # 2. Most purchased phones
-List the top 5 phones that appear on the most invoice lines. This is implemented in the file app/Http/Controllers/Admin/AdminPhoneController.php
+List the top 5 phones that appear on the most invoice lines. This is implemented in the file `app/Http/Controllers/Admin/AdminPhoneController.php`
+
 The implementation starts on line 94 and consists of this piece of code:
 ```php
     public function mostPurchased(): View
@@ -27,7 +29,8 @@ The implementation starts on line 94 and consists of this piece of code:
 # 3. Search phone by name
 
 # 4. View purchase history
-Shows the related invoices made by the current user. This is implemented in the file app/Http/Controllers/InvoiceController.php
+Shows the related invoices made by the current user. This is implemented in the file `app/Http/Controllers/InvoiceController.php`
+
 The implementation starts on line 10 and consists of this piece of code:
 ```php
     public function index(): View
