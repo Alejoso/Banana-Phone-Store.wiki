@@ -18,3 +18,4 @@ This application allows administrators to manage offices and the mobile phones a
 - [Programming Style Guide](Programming-Style-Guide)
 - [Programming Rules](Programming-Rules)
 - [Interesting Functionalities](Interesting-Functionalities)
+- [Screenshots](Screenshots)
