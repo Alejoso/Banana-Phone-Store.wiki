@@ -27,7 +27,19 @@ The implementation starts on line 94 and consists of this piece of code:
     }
 ``` 
 # 3. Search phone by name
+Let the user search a phone by name via text input. This is implemented in the file `app/Http/Controllers/PhoneController.php`
 
+The implementation starts on line 28 and consists of this piece of code:
+```php
+    public function search(): View
+    {
+        $viewData = [];
+        
+        $viewData['phones'] = Phone::with(['office'])->where('name', 'like', '%'.request('name').'%')->get();
+
+        return view('phone.index')->with('viewData', $viewData);
+    }
+```
 # 4. View purchase history
 Shows the related invoices made by the current user. This is implemented in the file `app/Http/Controllers/InvoiceController.php`
 
