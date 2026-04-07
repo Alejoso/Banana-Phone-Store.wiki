@@ -14,7 +14,7 @@ This application allows administrators to manage offices and the mobile phones a
 
 ## Related Links
 
-- [Deliverable](Deliverable)
+- [Deliverable](Deliverable-1)
 - [Programming Style Guide](Programming-Style-Guide)
 - [Programming Rules](Programming-Rules)
 - [Interesting Functionalities](Interesting-Functionalities)
