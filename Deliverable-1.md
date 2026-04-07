@@ -1,4 +1,31 @@
-# Diagrama de clases
+# 1. Logo
+
+<img width="524" height="519" alt="image" src="https://github.com/user-attachments/assets/fc9a1fc4-c478-46f5-a1a4-34b54f3c39ca" />
+
+# 2. Verbal model
+
+## 2.1 Project Description
+
+The proposed project consists of a web application developed using Laravel, aimed at both mobile phone enthusiasts and general customers. The platform allows users to explore available inventory, compare prices across different company branches and warehouses, and choose the most convenient option based on their preferences.
+
+## 2.2 Project Scope
+
+The application focuses on providing an integrated system for inventory visualization, sales management, and transaction processing. It includes features such as product browsing, user authentication, purchase history, and administrative tools for managing phones, offices, users, and invoices. The system supports both online purchases and in-store decision-making.
+
+## 2.3 Actors involved
+
+The system involves three main actors:
+
+1. Administrators: Manage products, users, offices, and sales data through an admin panel.
+2. Registered Users: Can browse products, make purchases, and view their purchase history.
+3. Unregistered Users: Can explore available products and prices without needing an account.
+
+## 2.4 Benefits of Proposal
+
+This application improves accessibility to product information, enhances customer experience by offering flexible purchasing options, and provides businesses with better control over inventory and sales data. Additionally, it bridges the gap between physical and digital shopping by allowing users to either buy online or use the platform for informed in-store visits.
+
+
+# 3. Class Diagram
 
 [Link](https://lucid.app/lucidchart/1902333e-4175-45d7-bad3-0dd9ee0e8c96/edit?viewport_loc=-2203%2C-601%2C2124%2C1030%2C0_0&invitationId=inv_85dcfa5c-56a6-4f70-bbea-4dda370f2c07)
 
