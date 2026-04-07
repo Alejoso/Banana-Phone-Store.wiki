@@ -2,10 +2,8 @@
 
 ## General aspects
 - All classes must follow the **Single Responsibility Principle**.
-- The project must follow the **Dependency Inversion Principle** whenever applicable.
 - Imports must always be declared at the top of the file.
 - Debugging functions such as `dd()`, `dump()`, `var_dump()`, `print_r()`, `echo`, and `print` must not be left in committed code.
-- All code must be formatted with Laravel Pint before requesting a merge request by running `./vendor/bin/pint`.
 
 ## Frontend collaboration rules
 
@@ -14,7 +12,7 @@
 - Additional views should be named according to their purpose, such as `create.blade.php`, `show.blade.php`, or `edit.blade.php`.
 - The file `resources/views/layouts/app.blade.php` must not be modified.
 - Shared layout files must remain stable during feature development to avoid unnecessary merge conflicts.
-- If a change to `app.blade.php` is absolutely necessary, it must be discussed with the team first.
+- If a change to `app.blade.php` is necessary, it must be discussed with the team first.
 
 ### Frontend distribution
 - Each module or resource should have its own folder inside `resources/views`.
