@@ -5,7 +5,7 @@
 | --------- | ------------------------ |
 | Architect | Alejandro Tirado Ramirez |
 | Developer | Simon Sloan Garcia Villa |
-| Developer | Laura                    |
+| Developer | Laura Ortiz Usme         |
 | Developer | Miguel                   |
 
 ## Application Description
