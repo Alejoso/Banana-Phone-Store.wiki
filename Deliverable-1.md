@@ -35,6 +35,9 @@ This application improves accessibility to product information, enhances custome
 
 [Link](https://drive.google.com/file/d/1c2PcZ29qY_SxbpoblvDWfCrDLpJp_lqM/view?usp=sharing)
 
-<img width="1488" height="732" alt="image" src="https://github.com/user-attachments/assets/0c927711-c806-4356-85d1-d0917377f936" />
+<img width="1618" height="812" alt="image" src="https://github.com/user-attachments/assets/3c85d9e7-6e98-4d2a-a8eb-e732a4486d1a" />
 
-<img width="1440" height="822" alt="image" src="https://github.com/user-attachments/assets/705ce37f-ad0f-42c0-925f-5c767fca818a" />
+<img width="1607" height="803" alt="image" src="https://github.com/user-attachments/assets/34a63724-2a88-4833-8b19-83458a5fcf4e" />
+
+<img width="1641" height="792" alt="image" src="https://github.com/user-attachments/assets/c312b107-a7d5-4f40-a88a-e43ffe64fda9" />
+
