@@ -35,6 +35,22 @@ This application improves accessibility to product information, enhances custome
 
 [Link](https://drive.google.com/file/d/1c2PcZ29qY_SxbpoblvDWfCrDLpJp_lqM/view?usp=sharing)
 
+## 4.1 General Architecture
 <img width="1606" height="798" alt="image" src="https://github.com/user-attachments/assets/fd259973-cde5-4a3e-acdc-278318f10fef" />
 <img width="1607" height="800" alt="image" src="https://github.com/user-attachments/assets/7073c6e9-0ddf-4dd8-95d8-26544da4da76" />
 <img width="1610" height="342" alt="image" src="https://github.com/user-attachments/assets/55fc14a3-aba1-4a09-8403-a678504af205" />
+
+## 4.2 Detailed Architecture - File Connections
+<img width="1788" height="675" alt="image" src="https://github.com/user-attachments/assets/2eb6a855-d7d0-4568-9de0-43cf1e587ce2" />
+<img width="1622" height="522" alt="image" src="https://github.com/user-attachments/assets/9cec6d37-59aa-4dfc-831f-3cc796935beb" />
+<img width="1262" height="748" alt="image" src="https://github.com/user-attachments/assets/b1bd3fad-5fbd-4b22-b8db-68bb167aa57c" />
+<img width="1153" height="616" alt="image" src="https://github.com/user-attachments/assets/f6129c4e-1f65-41ac-b1ed-4aaba7caaff6" />
+<img width="1447" height="672" alt="image" src="https://github.com/user-attachments/assets/1c000b34-e564-4812-8974-71093d9d4f89" />
+<img width="887" height="553" alt="image" src="https://github.com/user-attachments/assets/b770937d-a684-452e-9055-46d878486528" />
+<img width="1040" height="467" alt="image" src="https://github.com/user-attachments/assets/6a3e9dce-0676-417f-af58-7d5572bdaa27" />
+<img width="1041" height="471" alt="image" src="https://github.com/user-attachments/assets/a9bfe84e-e4ab-40e4-bb9d-7af3543f7427" />
+<img width="1037" height="472" alt="image" src="https://github.com/user-attachments/assets/f4a79deb-ee42-44e5-939c-e0c74f8931f2" />
+<img width="1008" height="467" alt="image" src="https://github.com/user-attachments/assets/f8aac803-dd41-4a7f-8dc8-8e43f10893db" />
+<img width="1012" height="651" alt="image" src="https://github.com/user-attachments/assets/9cf03953-05db-40a6-bd55-c347095b237e" />
+<img width="1212" height="766" alt="image" src="https://github.com/user-attachments/assets/4cd782da-0489-4cf4-a400-d2c425ec67cc" />
+
